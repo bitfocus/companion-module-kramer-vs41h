@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "kramer-vs41h",
+	"name": "kramer-vs41h",
+	"shortname": "VS-41H",
+	"description": "Controls a Kramer VS-41H HDMI switcher",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-kramer-vs41h.git",
+	"bugs": "https://github.com/bitfocus/companion-module-kramer-vs41h/issues",
+	"maintainers": [
+		{
+			"name": "Steve Therrien",
+			"email": "git@stevetherrien.ca"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Kramer",
+	"products": ["VS-41H"],
+	"keywords": ["Video switcher", "HDMI"]
+}
